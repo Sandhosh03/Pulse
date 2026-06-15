@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+local.properties
+build/
+**/build/
+captures/
+*.iml
+
+# Release artifacts
+*.apk
+
+# Signing keys (VERY IMPORTANT)
+*.jks
+*.keystore
